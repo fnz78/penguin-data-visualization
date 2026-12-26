@@ -3,7 +3,7 @@
 Telling the story of 344 penguins from three species through bar charts, scatter plots,
 histograms, box plots and correlation heatmaps with a custom colour palette.
 
-**Author:** K N Farhan Nazim
+**Author:**fnz78
 
 ## Project structure
     penguin-data-visualization/
