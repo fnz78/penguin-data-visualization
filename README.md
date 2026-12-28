@@ -1,5 +1,6 @@
 # Palmer Penguins: Data Visualization with Matplotlib & Seaborn
 
+
 Telling the story of 344 penguins from three species through bar charts, scatter plots,
 histograms, box plots and correlation heatmaps with a custom colour palette.
 
